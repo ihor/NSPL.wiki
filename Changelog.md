@@ -1,5 +1,3 @@
-# CHANGELOG
-
 ## 1.1 / 2016-05-19
 
 * Improved performance
