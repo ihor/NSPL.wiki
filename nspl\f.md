@@ -1,5 +1,3 @@
-## nspl\f
-
 Provides functions that act on other functions. Helps to write code in functional programming paradigm.
 
 * [id](#idvalue)
