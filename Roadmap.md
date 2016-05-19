@@ -1,0 +1,1 @@
+- Add laziness in version 1.2
