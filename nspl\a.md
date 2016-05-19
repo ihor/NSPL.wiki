@@ -1,5 +1,3 @@
-## nspl\a
-
 Provides missing array functions which also can be applied to traversable sequences
 
 * [all](#allsequence-predicate)
